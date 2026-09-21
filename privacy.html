@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DropMyWeight — Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #1d1d1f;
+            background-color: #ffffff;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .meta {
+            font-size: 14px;
+            color: #6e6e73;
+            margin-bottom: 32px;
+        }
+        .intro {
+            margin-bottom: 28px;
+        }
+        h2 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 28px;
+            margin-bottom: 10px;
+        }
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 18px;
+            margin-bottom: 8px;
+        }
+        p {
+            margin-bottom: 14px;
+        }
+        ul {
+            margin-bottom: 14px;
+            padding-left: 24px;
+        }
+        ul li {
+            margin-bottom: 6px;
+        }
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            margin-top: 48px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e5e7;
+            font-size: 13px;
+            color: #6e6e73;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Last Updated: September 19, 2025 &middot; Version 1.0.0</p>
+
+        <p class="intro">This Privacy Policy describes how DropMyWeight ("the App", "we", "us") collects, uses, stores, and shares your information. By using the App, you consent to the practices described in this policy.</p>
+
+        <h2>1. Information We Collect</h2>
+
+        <h3>1.1 Account Information</h3>
+        <p>When you sign in with Google, we receive your Google account email address and display name. We use Firebase Authentication to manage your identity. We do not store your Google password.</p>
+
+        <h3>1.2 Health &amp; Fitness Data</h3>
+        <ul>
+            <li>Body measurements: weight, height, age, biological sex</li>
+            <li>Activity level and weight goals (lose, gain, maintain)</li>
+            <li>Food log entries: food names, amounts, nutrition values (calories, protein, fat, carbs, sodium, cholesterol, sugar), meal types, dates</li>
+            <li>Exercise entries: exercise names, calories burned, duration, dates</li>
+            <li>Weight history entries over time</li>
+            <li>Dietary preferences and nutrition alert settings</li>
+        </ul>
+
+        <h3>1.3 AI Interaction Data</h3>
+        <p>When you use AI features, the text you type or speak (food descriptions, exercise descriptions, meal requests) is sent to our server-side proxy, which forwards it to Anthropic's Claude AI for processing. If you use the photo ingredient identification feature, the photo data is also sent to Claude. These inputs are processed to generate responses and are not stored by us beyond the immediate request.</p>
+
+        <h3>1.4 Location Data</h3>
+        <p>If you use the restaurant suggestion feature, your approximate location is temporarily used to search for nearby restaurants via Apple MapKit. Location data is not stored on our servers or persisted on your device.</p>
+
+        <h3>1.5 Voice Data</h3>
+        <p>If you use voice input or the "Hey Cali" wake word feature, audio is processed by Apple's Speech Recognition framework (on-device or via Apple's servers, depending on your device). We do not record or store audio. Transcribed text is processed the same as typed text.</p>
+
+        <h3>1.6 Device &amp; Usage Data</h3>
+        <p>We store daily AI usage counts (number of requests per feature) locally on your device to enforce free-tier limits. We do not collect device identifiers, IP addresses, or analytics data. We do not use any third-party analytics SDKs.</p>
+
+        <h2>2. How We Use Your Information</h2>
+        <p>We use your information to:</p>
+        <ul>
+            <li>Provide calorie tracking, nutrition logging, and exercise tracking</li>
+            <li>Calculate your daily calorie budget based on your profile</li>
+            <li>Generate AI-powered nutrition estimates, meal suggestions, and exercise calorie estimates</li>
+            <li>Sync your data across your devices via Firebase Firestore</li>
+            <li>Process subscription purchases and manage your plan tier</li>
+            <li>Display calorie data in widgets and Live Activities on your Lock Screen</li>
+            <li>Enable Siri voice commands for meal logging</li>
+            <li>Improve the accuracy of our nutrition database through anonymized crowd-sourced caching</li>
+        </ul>
+
+        <h2>3. Data Storage &amp; Security</h2>
+
+        <h3>3.1 Local Storage</h3>
+        <p>Your data is stored locally on your device using SwiftData (Apple's encrypted-at-rest database). Widget data is shared via a secure App Group container.</p>
+
+        <h3>3.2 Cloud Storage</h3>
+        <p>Your data is synced to Google Firebase Firestore, which uses SSL/TLS encryption in transit and encryption at rest. Data is stored under your unique user ID and is not accessible to other users. Firebase servers are located in the United States (us-central1).</p>
+
+        <h3>3.3 AI Processing</h3>
+        <p>All AI requests are routed through a Firebase Cloud Function proxy. Your Anthropic API key is stored server-side only and is never present on your device. Requests are authenticated using your Firebase ID token.</p>
+
+        <h3>3.4 Crowd-Sourced Cache</h3>
+        <p>AI-estimated nutrition and exercise results may be stored in a shared, anonymized cache in Firestore. This cache contains only food/exercise names, normalized queries, and nutrition values. It does not contain any personally identifiable information. Other users may benefit from cached results to reduce redundant AI calls.</p>
+
+        <h2>4. Data Sharing</h2>
+        <p>We share your data only with the following parties and only as necessary to provide the service:</p>
+        <ul>
+            <li>Google/Firebase: Authentication, cloud data storage, cloud function hosting</li>
+            <li>Anthropic: Food/exercise text and photo data for AI processing (via server-side proxy; no direct client connection)</li>
+            <li>USDA FoodData Central: Food search queries (public API, no personal data sent)</li>
+            <li>Open Food Facts: Barcode lookups and food search queries (public API, no personal data sent)</li>
+            <li>Apple: In-app purchase transactions, speech recognition, map searches, Siri commands</li>
+        </ul>
+        <p>We do NOT sell, rent, or trade your personal information to any third party. We do NOT use your data for advertising. We do NOT share your data with data brokers.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>The App is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you are between 13 and 17, you may use the App only with parental or guardian consent. If we learn that we have collected data from a child under 13, we will delete it promptly. Contact us at <a href="mailto:me.appdevv@gmail.com">me.appdevv@gmail.com</a> to report concerns.</p>
+
+        <h2>6. Your Rights</h2>
+        <p>You have the right to:</p>
+        <ul>
+            <li>Access your data: All your data is visible in the App at all times.</li>
+            <li>Export your data: Contact us to request a copy of your data.</li>
+            <li>Delete your data: You can delete individual entries in the App. To delete your entire account and all associated data, contact us at <a href="mailto:me.appdevv@gmail.com">me.appdevv@gmail.com</a>.</li>
+            <li>Withdraw consent: You can stop using the App and request data deletion at any time.</li>
+            <li>Restrict processing: You can disable AI features, location access, microphone access, and Siri in the App settings or iOS Settings.</li>
+        </ul>
+
+        <h2>7. Data Retention</h2>
+        <p>Your data is retained as long as your account is active. If you delete your account, we will delete your personal data from Firestore within 30 days. Anonymized data in the shared nutrition cache (which contains no personal identifiers) may be retained indefinitely.</p>
+
+        <h2>8. Permissions</h2>
+        <p>The App may request the following iOS permissions, each only when the relevant feature is used:</p>
+        <ul>
+            <li>Camera: For barcode scanning and photo-based ingredient identification</li>
+            <li>Microphone: For voice input and wake word detection</li>
+            <li>Location (When In Use): For nearby restaurant search</li>
+            <li>Siri: For voice-command meal logging</li>
+            <li>Notifications: For Live Activity updates on the Lock Screen</li>
+        </ul>
+        <p>You can revoke any permission at any time through iOS Settings. The App will continue to function with reduced features if permissions are denied.</p>
+
+        <h2>9. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. When we make material changes, you will be notified in the App and required to re-accept the updated policy before continuing to use the App. The "Last Updated" date at the top indicates the most recent revision.</p>
+
+        <h2>10. Contact</h2>
+        <p>For questions, concerns, or data requests, contact us at:<br>
+        Email: <a href="mailto:me.appdevv@gmail.com">me.appdevv@gmail.com</a></p>
+
+        <h2>11. California Residents (CCPA)</h2>
+        <p>If you are a California resident, you have additional rights under the California Consumer Privacy Act (CCPA), including the right to know what personal information is collected, the right to delete it, and the right to opt out of the sale of personal information. We do not sell personal information. To exercise your rights, contact us at <a href="mailto:me.appdevv@gmail.com">me.appdevv@gmail.com</a>.</p>
+
+        <h2>12. European Residents (GDPR)</h2>
+        <p>If you are a resident of the European Economic Area, you have additional rights under the General Data Protection Regulation (GDPR), including the right to access, rectify, erase, restrict processing, data portability, and object to processing. Our legal basis for processing is your consent (which you provide by accepting this policy) and the performance of a contract (providing the App's services). To exercise your rights, contact us at <a href="mailto:me.appdevv@gmail.com">me.appdevv@gmail.com</a>.</p>
+
+        <div class="footer">
+            <p>&copy; 2025 MeAppDev. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
