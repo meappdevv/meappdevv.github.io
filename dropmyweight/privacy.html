@@ -75,7 +75,7 @@
 <body>
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p class="meta">Last Updated: September 19, 2025 &middot; Version 1.0.0</p>
+        <p class="meta">Last Updated: September 27, 2026 &middot; Version 1.2.0</p>
 
         <p class="intro">This Privacy Policy describes how DropMyWeight ("the App", "we", "us") collects, uses, stores, and shares your information. By using the App, you consent to the practices described in this policy.</p>
 
@@ -101,10 +101,21 @@
         <p>If you use the restaurant suggestion feature, your approximate location is temporarily used to search for nearby restaurants via Apple MapKit. Location data is not stored on our servers or persisted on your device.</p>
 
         <h3>1.5 Voice Data</h3>
-        <p>If you use voice input or the "Hey Cali" wake word feature, audio is processed by Apple's Speech Recognition framework (on-device or via Apple's servers, depending on your device). We do not record or store audio. Transcribed text is processed the same as typed text.</p>
+        <p>If you use voice input or the "Hey Logi" wake word feature, audio is processed by Apple's Speech Recognition framework (on-device or via Apple's servers, depending on your device). We do not record or store audio. Transcribed text is processed the same as typed text.</p>
 
-        <h3>1.6 Device &amp; Usage Data</h3>
+        <h3>1.6 Apple Health Data</h3>
+        <p>If you enable Apple Health integration, we read workout data (workout type, duration, calories burned, date) from Apple HealthKit. This data is stored locally on your device and is NOT uploaded to our servers or synced to the cloud. You can disconnect Apple Health at any time in Settings, which removes all imported workout data. We only request read access — we never write to your Apple Health data.</p>
+
+        <h3>1.7 Device &amp; Usage Data</h3>
         <p>We store daily AI usage counts (number of requests per feature) locally on your device to enforce free-tier limits. We do not collect device identifiers, IP addresses, or analytics data. We do not use any third-party analytics SDKs.</p>
+
+        <h3>1.8 Social &amp; Friends Data</h3>
+        <ul>
+            <li>Username (publicly searchable by other users)</li>
+            <li>Friend relationships (who you are connected with)</li>
+            <li>Friend requests (sent and received)</li>
+            <li>Shared day snapshots: when you share a day with a friend, a frozen copy of your daily meal and activity data (calories, macronutrients, food entries, exercise entries) is stored along with your username and display name in the recipient's Firestore account. These are immutable point-in-time copies.</li>
+        </ul>
 
         <h2>2. How We Use Your Information</h2>
         <p>We use your information to:</p>
@@ -116,6 +127,7 @@
             <li>Process subscription purchases and manage your plan tier</li>
             <li>Display calorie data in widgets and Live Activities on your Lock Screen</li>
             <li>Enable Siri voice commands for meal logging</li>
+            <li>Enable social features including friend connections, username search, and sharing daily meal &amp; activity snapshots with friends</li>
             <li>Improve the accuracy of our nutrition database through anonymized crowd-sourced caching</li>
         </ul>
 
@@ -142,6 +154,7 @@
             <li>Open Food Facts: Barcode lookups and food search queries (public API, no personal data sent)</li>
             <li>Apple: In-app purchase transactions, speech recognition, map searches, Siri commands</li>
         </ul>
+        <p>Other users of the App may see certain information when you use social features. Your username is publicly searchable so that other users can send you friend requests. When you share a day snapshot with a friend, the recipient can see your username, display name, and the meal and activity data included in that snapshot. Users on your friends list can see your username and display name.</p>
         <p>We do NOT sell, rent, or trade your personal information to any third party. We do NOT use your data for advertising. We do NOT share your data with data brokers.</p>
 
         <h2>5. Children's Privacy</h2>
@@ -167,6 +180,7 @@
             <li>Microphone: For voice input and wake word detection</li>
             <li>Location (When In Use): For nearby restaurant search</li>
             <li>Siri: For voice-command meal logging</li>
+            <li>Health (HealthKit): For importing workout data from Apple Health</li>
             <li>Notifications: For Live Activity updates on the Lock Screen</li>
         </ul>
         <p>You can revoke any permission at any time through iOS Settings. The App will continue to function with reduced features if permissions are denied.</p>
