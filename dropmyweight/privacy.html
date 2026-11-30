@@ -111,11 +111,12 @@
         <p>We keep daily AI usage counts (number of requests per feature, and Bites used) on your device and in your account on our server to enforce plan limits. We do not collect device identifiers, IP addresses, or analytics data. We do not use any third-party analytics SDKs.</p>
 
         <h3>1.8 Social &amp; Friends Data</h3>
+        <p>If you use social features, we collect and store:</p>
         <ul>
-            <li>Username (publicly searchable by other users)</li>
+            <li>Your username (publicly searchable by other users)</li>
             <li>Friend relationships (who you are connected with)</li>
             <li>Friend requests (sent and received)</li>
-            <li>Shared day snapshots: when you share a day with a friend, a frozen copy of your daily meal and activity data (calories, macronutrients, food entries, exercise entries) is stored along with your username and display name in the recipient's Firestore account. These are immutable point-in-time copies.</li>
+            <li>Shared day snapshots: When you share a day with a friend, a frozen copy of your daily meal and activity data (calorie target, calories, macronutrients, food entries, exercise entries) along with your username and display name is stored in the recipient's Firestore account. These snapshots are immutable point-in-time copies and are not updated if you later modify your data. Removing a friend does not delete snapshots you already shared with them.</li>
         </ul>
 
         <h3>1.9 Profile Photo (Optional)</h3>
@@ -135,8 +136,8 @@
             <li>Process subscription purchases and manage your plan tier</li>
             <li>Display calorie data in widgets and Live Activities on your Lock Screen</li>
             <li>Enable Siri voice commands for meal logging</li>
-            <li>Enable social features including friend connections, username search, and sharing daily meal &amp; activity snapshots with friends</li>
             <li>Improve the accuracy of our nutrition database through anonymized crowd-sourced caching</li>
+            <li>Enable social features including friend connections, username search, and sharing daily meal &amp; activity snapshots with friends</li>
         </ul>
 
         <h2>3. Data Storage &amp; Security</h2>
@@ -163,7 +164,10 @@
             <li>Open Food Facts: Barcode lookups and food search queries (public API, no personal data sent)</li>
             <li>Apple: In-app purchase transactions, speech recognition, map searches, Siri commands</li>
         </ul>
-        <p>Other users of the App may see certain information when you use social features. Your username is publicly searchable so that other users can send you friend requests. When you share a day snapshot with a friend, the recipient can see your username, display name, and the meal and activity data included in that snapshot. Users on your friends list can see your username and display name.</p>
+        <p>Additionally, when you use social features, other users of the App may see certain information:</p>
+        <ul>
+            <li>Other users: Your username is publicly searchable, so any signed-in user of the App can find it and send you a friend request. When you send a friend request, the recipient can see your username and display name. When you share a day snapshot with a friend, the recipient can see your username, display name, and the meal and activity data included in that snapshot. Users on your friends list can see your username and display name.</li>
+        </ul>
         <p>We do NOT sell, rent, or trade your personal information to any third party. We do NOT use your data for advertising. We do NOT share your data with data brokers.</p>
 
         <h2>5. Children's Privacy</h2>
